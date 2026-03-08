@@ -1,2 +1,16 @@
 {"timestamp": "2026-03-08T07:45:49.603214+00:00", "step": "step1", "event": "install_verified", "details": {"binary": "/usr/bin/qoder", "version": "0.5.2"}}
 {"timestamp": "2026-03-08T07:46:02.051701+00:00", "step": "step1", "event": "install_verified", "details": {"binary": "/usr/bin/qoder", "version": "0.5.2"}}
+{"timestamp": "2026-03-08T08:04:42+00:00", "step": "step2", "event": "qoder_onboarding_bypassed", "details": {"method": "electron_cdp", "workspace": "/workspace/qoder-test"}}
+{"timestamp": "2026-03-08T08:06:45+00:00", "step": "step2", "event": "pkce_login_started", "details": {"source": "qoder_renderer_log"}}
+{"timestamp": "2026-03-08T08:07:00+00:00", "step": "step2", "event": "signin_url_copied", "details": {"method": "xclip_from_qoder_notification"}}
+{"timestamp": "2026-03-08T08:10:00+00:00", "step": "step2", "event": "external_browser_opened", "details": {"browser": "google-chrome", "mode": "remote_debugging"}}
+{"timestamp": "2026-03-08T08:11:00+00:00", "step": "step2", "event": "email_submitted", "details": {"result": "password_page_visible"}}
+{"timestamp": "2026-03-08T08:12:00+00:00", "step": "step2", "event": "password_submitted", "details": {"result": "captcha_gate_visible"}}
+{"timestamp": "2026-03-08T08:36:49.013150+00:00", "step": "step2", "event": "auth_failed", "details": {"reason": "slider_captcha_blocked_automation", "qoder_error": "pkce_login_timeout"}}
+{"timestamp": "2026-03-08T08:04:42+00:00", "step": "step2", "event": "qoder_onboarding_bypassed", "details": {"method": "electron_cdp", "workspace": "/workspace/qoder-test"}}
+{"timestamp": "2026-03-08T08:06:45+00:00", "step": "step2", "event": "pkce_login_started", "details": {"source": "qoder_renderer_log"}}
+{"timestamp": "2026-03-08T08:07:00+00:00", "step": "step2", "event": "signin_url_copied", "details": {"method": "xclip_from_qoder_notification"}}
+{"timestamp": "2026-03-08T08:10:00+00:00", "step": "step2", "event": "external_browser_opened", "details": {"browser": "google-chrome", "mode": "remote_debugging"}}
+{"timestamp": "2026-03-08T08:11:00+00:00", "step": "step2", "event": "email_submitted", "details": {"result": "password_page_visible"}}
+{"timestamp": "2026-03-08T08:12:00+00:00", "step": "step2", "event": "password_submitted", "details": {"result": "captcha_gate_visible"}}
+{"timestamp": "2026-03-08T08:37:28.251410+00:00", "step": "step2", "event": "auth_failed", "details": {"reason": "slider_captcha_blocked_automation", "qoder_error": "pkce_login_timeout"}}

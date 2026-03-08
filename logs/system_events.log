@@ -2984,3 +2984,99 @@ Processing triggers for shared-mime-info (2.4-4) ...
 74d77c7d1ac40a2322fcdbb2d50483a04f2580a6
 x64
 [2026-03-08T07:44:42+00:00] STEP1_INSTALL success
+
+===== STEP2_AUTH_EXCERPTS =====
+--- main.log ---
+2026-03-08 08:04:01.389 [info] [GoProcessService] Using executable product name: Qoder (dev environment: false)
+2026-03-08 08:04:01.389 [info] [GoProcessService] Using writable install directory directly
+2026-03-08 08:04:01.389 [warning] [GoProcessService] Failed to change binary permissions: A system error occurred (EPERM: operation not permitted, chmod '/usr/share/qoder/resources/app/resources/bin/x86_64_linux')
+2026-03-08 08:04:01.389 [info] [GoProcessService] Starting go process: /usr/share/qoder/resources/app/resources/bin/x86_64_linux/Qoder start --workDir /home/ubuntu/.config/Qoder/SharedClientCache
+2026-03-08 08:04:01.389 [info] update#setState idle
+2026-03-08 08:04:02.724 [info] [PtyHostService] Starting pty host, restartCount: 0
+2026-03-08 08:04:02.736 [info] update#isLatestVersion - checking version at: https://center.qoder.sh/algo/api/update/linux-x64/stable/0.5.2?machineId=9e5133a557d62e6257b14acbbab497c75a687d9ea91ff8a93bcde0e487ce23ba&umid=P1gAOE2bDsKBlnad_bQpX8rzP5Dv-f4mw1piUm4500lnFZZC-vZMDSgi3v7ibM7I-mDX4NsQ5dO2APqxcWGT5Wvj
+2026-03-08 08:04:11.309 [info] [GoProcessService] Read cosy info from .info.json: port=56510, pid=15846, socketPath=/home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock, isDev=false
+2026-03-08 08:04:11.310 [info] [GoProcessService] Read cosy info from .info.json: port=56510, pid=15846, socketPath=/home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock, isDev=false
+2026-03-08 08:04:11.312 [info] [GoProcessService] Health check IPC connection created successfully: /home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock
+2026-03-08 08:04:31.380 [info] update#doCheckForUpdates - checking for updates at: https://center.qoder.sh/algo/api/update/linux-x64/stable/0.5.2?machineId=9e5133a557d62e6257b14acbbab497c75a687d9ea91ff8a93bcde0e487ce23ba&umid=P1gAOE2bDsKBlnad_bQpX8rzP5Dv-f4mw1piUm4500lnFZZC-vZMDSgi3v7ibM7I-mDX4NsQ5dO2APqxcWGT5Wvj&bg=true
+2026-03-08 08:04:31.380 [info] update#setState checking for updates
+2026-03-08 08:04:31.633 [info] update#setState idle
+--- renderer.log ---
+2026-03-08 08:04:02.231 [info] [QoderAuthService] Restored from storage
+2026-03-08 08:04:02.307 [info] Started local extension host with pid 15910.
+2026-03-08 08:04:02.370 [info] ComputeTargetPlatform: linux-x64
+2026-03-08 08:04:02.671 [warning] [ms-python.python]: Cannot register 'python.venvPath'. This property is already registered.
+2026-03-08 08:04:02.917 [info] [AicodingServerRequestService] Service initialized
+2026-03-08 08:04:02.921 [info] [SpeechRecognitionService] Service initialized
+2026-03-08 08:04:03.248 [info] [TerminalSandbox] Checking bwrap on local machine
+2026-03-08 08:04:03.437 [info] [DynamicConfigService] Initialized with version: 1.0.3
+2026-03-08 08:04:03.440 [info] [AicodingServerRequestService] Server endpoint service initialized
+2026-03-08 08:04:03.441 [info] [TerminalSandbox] Getting Linux distro from local machine
+2026-03-08 08:04:03.649 [info] Profile client is ready
+2026-03-08 08:04:03.649 [info] Agent is ready
+2026-03-08 08:04:03.649 [info] Remote WebSocket connected, syncing configuration to go client...
+2026-03-08 08:04:03.723 [info] Language client is ready
+2026-03-08 08:04:03.723 [info] [ApplicationConfigService] Service connection state changed: connected
+2026-03-08 08:04:03.750 [info] Successfully synced configuration to client.
+2026-03-08 08:04:03.750 [info] Configuration synced to go client after remote WebSocket connected.
+2026-03-08 08:04:03.750 [info] Successfully synced configuration to client.
+2026-03-08 08:04:05.645 [info] [perf] Render performance baseline is 14ms
+2026-03-08 08:06:45.952 [info] [QoderPkceLoginService] Starting PKCE login flow
+2026-03-08 08:06:45.963 [info] [QoderPkceLoginService] URL opened bcb19db6b8cc48bebd06c3cd19bb1001
+2026-03-08 08:13:01.190 [error] [QoderPkceLoginService] Login failed: Login timeout: please try again
+2026-03-08 08:13:01.204 [error] Login timeout: please try again: PkceLoginError: Login timeout: please try again
+    at q5i._pollDeviceToken (vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:21257:54355)
+    at async vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:21257:52077
+    at async o (vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:17506:15746)
+--- basic.log ---
+2026-03-08 08:04:03.584 [info] [ExtensionInstaller] All dynamic extensions are already installed
+2026-03-08 08:04:03.778 [info] [CommandService] Updated builtin commands: 9 commands
+2026-03-08 08:06:45.952 [info] AicodingLoginService: login started
+2026-03-08 08:13:01.190 [error] AicodingLoginService: login failed - pkce_login_timeout: Login timeout: please try again
+
+===== STEP2_AUTH_EXCERPTS =====
+--- main.log ---
+2026-03-08 08:04:01.389 [info] [GoProcessService] Using executable product name: Qoder (dev environment: false)
+2026-03-08 08:04:01.389 [info] [GoProcessService] Using writable install directory directly
+2026-03-08 08:04:01.389 [warning] [GoProcessService] Failed to change binary permissions: A system error occurred (EPERM: operation not permitted, chmod '/usr/share/qoder/resources/app/resources/bin/x86_64_linux')
+2026-03-08 08:04:01.389 [info] [GoProcessService] Starting go process: /usr/share/qoder/resources/app/resources/bin/x86_64_linux/Qoder start --workDir /home/ubuntu/.config/Qoder/SharedClientCache
+2026-03-08 08:04:01.389 [info] update#setState idle
+2026-03-08 08:04:02.724 [info] [PtyHostService] Starting pty host, restartCount: 0
+2026-03-08 08:04:02.736 [info] update#isLatestVersion - checking version at: https://center.qoder.sh/algo/api/update/linux-x64/stable/0.5.2?machineId=9e5133a557d62e6257b14acbbab497c75a687d9ea91ff8a93bcde0e487ce23ba&umid=P1gAOE2bDsKBlnad_bQpX8rzP5Dv-f4mw1piUm4500lnFZZC-vZMDSgi3v7ibM7I-mDX4NsQ5dO2APqxcWGT5Wvj
+2026-03-08 08:04:11.309 [info] [GoProcessService] Read cosy info from .info.json: port=56510, pid=15846, socketPath=/home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock, isDev=false
+2026-03-08 08:04:11.310 [info] [GoProcessService] Read cosy info from .info.json: port=56510, pid=15846, socketPath=/home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock, isDev=false
+2026-03-08 08:04:11.312 [info] [GoProcessService] Health check IPC connection created successfully: /home/ubuntu/.config/Qoder/SharedClientCache/qoder.sock
+2026-03-08 08:04:31.380 [info] update#doCheckForUpdates - checking for updates at: https://center.qoder.sh/algo/api/update/linux-x64/stable/0.5.2?machineId=9e5133a557d62e6257b14acbbab497c75a687d9ea91ff8a93bcde0e487ce23ba&umid=P1gAOE2bDsKBlnad_bQpX8rzP5Dv-f4mw1piUm4500lnFZZC-vZMDSgi3v7ibM7I-mDX4NsQ5dO2APqxcWGT5Wvj&bg=true
+2026-03-08 08:04:31.380 [info] update#setState checking for updates
+2026-03-08 08:04:31.633 [info] update#setState idle
+--- renderer.log ---
+2026-03-08 08:04:02.231 [info] [QoderAuthService] Restored from storage
+2026-03-08 08:04:02.307 [info] Started local extension host with pid 15910.
+2026-03-08 08:04:02.370 [info] ComputeTargetPlatform: linux-x64
+2026-03-08 08:04:02.671 [warning] [ms-python.python]: Cannot register 'python.venvPath'. This property is already registered.
+2026-03-08 08:04:02.917 [info] [AicodingServerRequestService] Service initialized
+2026-03-08 08:04:02.921 [info] [SpeechRecognitionService] Service initialized
+2026-03-08 08:04:03.248 [info] [TerminalSandbox] Checking bwrap on local machine
+2026-03-08 08:04:03.437 [info] [DynamicConfigService] Initialized with version: 1.0.3
+2026-03-08 08:04:03.440 [info] [AicodingServerRequestService] Server endpoint service initialized
+2026-03-08 08:04:03.441 [info] [TerminalSandbox] Getting Linux distro from local machine
+2026-03-08 08:04:03.649 [info] Profile client is ready
+2026-03-08 08:04:03.649 [info] Agent is ready
+2026-03-08 08:04:03.649 [info] Remote WebSocket connected, syncing configuration to go client...
+2026-03-08 08:04:03.723 [info] Language client is ready
+2026-03-08 08:04:03.723 [info] [ApplicationConfigService] Service connection state changed: connected
+2026-03-08 08:04:03.750 [info] Successfully synced configuration to client.
+2026-03-08 08:04:03.750 [info] Configuration synced to go client after remote WebSocket connected.
+2026-03-08 08:04:03.750 [info] Successfully synced configuration to client.
+2026-03-08 08:04:05.645 [info] [perf] Render performance baseline is 14ms
+2026-03-08 08:06:45.952 [info] [QoderPkceLoginService] Starting PKCE login flow
+2026-03-08 08:06:45.963 [info] [QoderPkceLoginService] URL opened bcb19db6b8cc48bebd06c3cd19bb1001
+2026-03-08 08:13:01.190 [error] [QoderPkceLoginService] Login failed: Login timeout: please try again
+2026-03-08 08:13:01.204 [error] Login timeout: please try again: PkceLoginError: Login timeout: please try again
+    at q5i._pollDeviceToken (vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:21257:54355)
+    at async vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:21257:52077
+    at async o (vscode-file://vscode-app/usr/share/qoder/resources/app/out/vs/workbench/workbench.desktop.main.js:17506:15746)
+--- basic.log ---
+2026-03-08 08:04:03.584 [info] [ExtensionInstaller] All dynamic extensions are already installed
+2026-03-08 08:04:03.778 [info] [CommandService] Updated builtin commands: 9 commands
+2026-03-08 08:06:45.952 [info] AicodingLoginService: login started
+2026-03-08 08:13:01.190 [error] AicodingLoginService: login failed - pkce_login_timeout: Login timeout: please try again

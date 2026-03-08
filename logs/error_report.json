@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "timestamp": "2026-03-08T08:37:28.251410+00:00",
+    "step": "step2_authentication",
+    "error_type": "AUTH_FAILED",
+    "message": "Automated PKCE login was blocked by Aliyun slider captcha; Qoder renderer log ended with pkce_login_timeout and login could not be completed autonomously.",
+    "recoverable": false
+  }
+]

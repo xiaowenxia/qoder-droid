@@ -1,12 +1,18 @@
 {
   "execution_id": "40c5c6e5-9a54-41a0-a8b5-7b456724971c",
   "timestamp_utc": "2026-03-08T07:43:59.153733+00:00",
-  "stage": "installed",
+  "stage": "auth_failed",
   "workspace": "/workspace",
   "git_branch": "test/2026-03-08/40c5c6e5-9a54-41a0-a8b5-7b456724971c",
   "notes": [
     "Initialized artifact structure before installation and login.",
-    "Qoder installed successfully and version verified."
+    "Qoder installed successfully and version verified.",
+    "Onboarding and sign-in surfaces were automated via Electron CDP and desktop automation.",
+    "Qoder opened an external PKCE login flow, but automated login was blocked by a slider captcha.",
+    "Step 3 was skipped because authenticated Agent features could not be reached."
   ],
-  "installed_version": "0.5.2"
+  "installed_version": "0.5.2",
+  "auth_status": "AUTH_FAILED",
+  "workspace_under_test": "/workspace/qoder-test",
+  "blocker": "Aliyun slider captcha prevented autonomous PKCE completion."
 }
