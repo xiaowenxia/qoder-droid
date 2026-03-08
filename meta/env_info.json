@@ -7,5 +7,13 @@
   "python": "3.12.3",
   "user": "ubuntu",
   "workspace": "/workspace",
-  "display": ":1"
+  "display": ":99",
+  "updated_at_utc": "2026-03-08T08:39:05.367239+00:00",
+  "qoder_binary": "/usr/bin/qoder",
+  "qoder_version": "0.5.2",
+  "window_manager": "xfwm4",
+  "external_browser": "/usr/local/bin/google-chrome",
+  "auth_result": "AUTH_FAILED",
+  "blocking_factor": "Aliyun slider captcha",
+  "workspace_under_test": "/workspace/qoder-test"
 }

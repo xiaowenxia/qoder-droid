@@ -8,6 +8,7 @@ REQUIRED = [
     ROOT / 'logs' / 'agent_conversation.jsonl',
     ROOT / 'logs' / 'system_events.log',
     ROOT / 'logs' / 'error_report.json',
+    ROOT / 'logs' / 'error_screenshots',
     ROOT / 'memory' / 'context_snapshot.json',
     ROOT / 'memory' / 'role_skills.yaml',
     ROOT / 'reports' / 'test_summary.md',
@@ -29,6 +30,9 @@ def main() -> int:
         json.loads((ROOT / 'memory' / 'context_snapshot.json').read_text(encoding='utf-8'))
     except json.JSONDecodeError as exc:
         print(f'Invalid JSON artifact: {exc}')
+        return 1
+    if not (ROOT / 'logs' / 'error_screenshots').is_dir():
+        print('error_screenshots is not a directory')
         return 1
     print('Artifact validation passed.')
     return 0

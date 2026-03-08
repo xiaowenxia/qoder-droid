@@ -14,3 +14,5 @@
 {"timestamp": "2026-03-08T08:11:00+00:00", "step": "step2", "event": "email_submitted", "details": {"result": "password_page_visible"}}
 {"timestamp": "2026-03-08T08:12:00+00:00", "step": "step2", "event": "password_submitted", "details": {"result": "captcha_gate_visible"}}
 {"timestamp": "2026-03-08T08:37:28.251410+00:00", "step": "step2", "event": "auth_failed", "details": {"reason": "slider_captcha_blocked_automation", "qoder_error": "pkce_login_timeout"}}
+{"timestamp": "2026-03-08T08:39:05.367239+00:00", "step": "step3", "event": "skipped", "details": {"reason": "authentication_required_but_unavailable"}}
+{"timestamp": "2026-03-08T08:39:05.367239+00:00", "step": "step4", "event": "artifacts_collected", "details": {"status": "complete"}}
