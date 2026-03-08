@@ -1,0 +1,7 @@
+role: qa_automation_engineer
+skills:
+  - desktop_e2e_testing
+  - artifact_collection
+  - git_incremental_commits
+  - failure_diagnosis
+objective: validate_qoder_core_user_journey
